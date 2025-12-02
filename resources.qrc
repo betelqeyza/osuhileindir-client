@@ -1,0 +1,12 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/">
+    <file>assets/favicon.svg</file>
+    <file>assets/minlogo.svg</file>
+    <file>assets/logo.svg</file>
+    <file>fonts/Font Awesome 6 Brands-Regular-400.otf</file>
+    <file>fonts/fontawesome-webfont.ttf</file>
+    <file>fonts/Font Awesome 6 Free-Regular-400.otf</file>
+    <file>fonts/Font Awesome 6 Free-Solid-900.otf</file>
+  </qresource>
+</RCC>
