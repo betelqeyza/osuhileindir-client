@@ -1,3 +1,9 @@
+/*
+ * osuhileindir.xyz Desktop Client - Updater
+ * Copyright (C) 2025 osuhileindir.xyz
+ * Licensed under GPL-3.0
+ */
+
 #include "updatemanager.h"
 #include <QCoreApplication>
 #include <QCryptographicHash>
